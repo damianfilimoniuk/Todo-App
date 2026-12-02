@@ -1,0 +1,171 @@
+/* FONT */
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono&display=swap');
+
+/* VARIABLES */
+:root {
+    --BG-COLOR: #FCF9EC;
+    --BUTTON-COLOR: #C9B5E0;
+    --FG-COLOR: #6061B6;
+    --WHITE: whitesmoke;
+    --GREEN: #8eae5c;
+    --RED: #D90000;
+}
+
+/* RESET */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* UTILITY CLASESS */
+.lined-through {
+    text-decoration: line-through;
+}
+
+/* GERNERAL STYLES */
+body {
+    align-items: flex-start;
+    background-color: var(--BG-COLOR);
+    display: flex;
+    font-family: "JetBrains Mono", monospace;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 15vh 0;
+}
+
+.screen {
+    align-items: center;
+    background-color: var(--FG-COLOR);
+    border-radius: 1rem;
+    box-shadow: 0 5px 5px rgba(0, 0, 0, 0.3);
+    color: var(--WHITE);
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    height: auto;
+    justify-content: center;
+    max-width: 600px;
+    padding: 2rem;
+    width: calc(100% - 2rem);
+}
+
+.screen__title {
+    font-size: 3rem;
+    text-align: center;
+}
+
+.screen__form {
+    align-items: stretch;
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    width: 100%;
+}
+
+.screen__input {
+    background-color: var(--WHITE);
+    border-radius: 0.75rem;
+    border: none;
+    box-shadow: 0 2px 2px rgba(0, 0, 0, 0.3);
+    font-size: 2rem;
+    font: inherit;
+    min-width: 0;
+    padding: 0.5rem;
+    width: 100%;
+}
+
+.screen__input:focus {
+    outline: none;
+}
+
+.button {
+    background-color: var(--WHITE);
+    color: var(--FG-COLOR);
+    border-radius: 0.75rem;
+    border: none;
+    box-shadow: 0 2px 2px rgba(0, 0, 0, 0.3);
+    cursor: pointer;
+    padding: 1rem;
+    text-wrap: nowrap;
+}
+
+.button i {
+    scale: 1.5;
+}
+
+.button-finish {
+    background-color: var(--WHITE);
+    color: var(--GREEN);
+}
+
+.button-done {
+    background-color: var(--GREEN);
+    color: var(--WHITE);
+}
+
+.button-delete {
+    background-color: var(--RED);
+    color: var(--WHITE);
+}
+
+
+.screen__container {
+    align-items: center;
+    border-radius: 0.75rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin: 1rem 0;
+    min-height: 100px;
+    width: 100%;
+}
+
+
+
+.task {
+    align-items: center;
+    border-radius: 1rem;
+    border: 1px solid var(--BG-COLOR);
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+    justify-content: space-between;
+    margin: 1rem 0;
+    min-height: 75px;
+    padding: 0 1rem;
+    width: 100%;
+}
+
+.task__text {
+    overflow-wrap: anywhere;
+}
+
+.task__buttons {
+    align-items: center;
+    display: flex;
+    flex-shrink: 0;
+    gap: 0.5rem;
+    justify-content: center;
+}
+
+
+@media screen and (max-width: 500px) {
+    .screen__form {
+        flex-direction: column;
+    }
+
+    .screen__input {
+        font-size: 1.25rem;
+        width: 100%;
+    }
+
+    .screen__form button {
+        width: 100%;
+    }
+
+    .task {
+        flex-direction: column;
+        padding: 1rem;
+    }
+}
